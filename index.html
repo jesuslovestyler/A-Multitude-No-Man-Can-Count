@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="A Multitude No Man Can Count — a short book by Tyler Austin James Kovalevich on how Scripture never reveals the number of the saved." />
+    <meta property="og:type" content="book" />
+    <meta property="og:title" content="A Multitude No Man Can Count" />
+    <meta property="og:description" content="Tyler's third book: Scripture never reveals the number of the saved — David's census warns against counting, Jesus refused the question, and the day of salvation is today." />
+    <meta property="og:url" content="https://jesuslovestyler.github.io/A-Multitude-No-Man-Can-Count/" />
+    <meta property="og:image" content="https://jesuslovestyler.github.io/A-Multitude-No-Man-Can-Count/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="A Multitude No Man Can Count" />
+    <meta name="twitter:description" content="Tyler's third book: Scripture never reveals the number of the saved — David's census warns against counting, Jesus refused the question, and the day of salvation is today." />
+    <meta name="twitter:image" content="https://jesuslovestyler.github.io/A-Multitude-No-Man-Can-Count/og-image.png" />
+    <link rel="icon" href="data:," />
+    <title>A Multitude No Man Can Count — Tyler Austin James Kovalevich</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #fafaf8;
+        --surface: #ffffff;
+        --ink: #211d16;
+        --ink-soft: #4c463c;
+        --ink-faint: #7d7668;
+        --gold: #96700f;
+        --gold-soft: #c8a44a;
+        --palm: #33523b;
+        --rule: #ddd6c6;
+        --bar-bg: rgba(250, 250, 248, 0.92);
+        --fs: 1.28rem;
+        --bottom-padding: 0px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #10141b;
+          --surface: #171d28;
+          --ink: #ece7da;
+          --ink-soft: #c9c2b2;
+          --ink-faint: #98917f;
+          --gold: #d3ab4e;
+          --gold-soft: #a9853a;
+          --palm: #8fb996;
+          --rule: #333a47;
+          --bar-bg: rgba(16, 20, 27, 0.92);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+
+      /* Reading progress */
+      .progress {
+        position: fixed; top: 0; left: 0; right: 0; height: 3px;
+        background: transparent; z-index: 40;
+      }
+      .progress > div {
+        height: 100%; width: 0%;
+        background: linear-gradient(90deg, var(--gold-soft), var(--gold));
+      }
+
+      /* Top bar */
+      .topbar {
+        position: sticky; top: 0; z-index: 30;
+        background: var(--bar-bg);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--rule);
+      }
+      .topbar-inner {
+        max-width: 46rem; margin: 0 auto;
+        display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;
+        padding: 0.35rem 1rem;
+      }
+      .home-link {
+        display: inline-flex; align-items: center; gap: 0.45rem;
+        min-height: 2.5rem; padding: 0.35rem 0.6rem;
+        color: var(--ink-soft); text-decoration: none;
+        font-size: 1.02rem; letter-spacing: 0.01em;
+        border-radius: 0.4rem;
+      }
+      .home-link:hover, .home-link:focus-visible { color: var(--gold); }
+      .home-link .house { font-size: 1.15rem; line-height: 1; color: var(--gold); }
+      .font-controls { display: flex; align-items: center; gap: 0.3rem; }
+      .font-controls span {
+        font-size: 0.92rem; color: var(--ink-faint); margin-right: 0.15rem; font-style: italic;
+      }
+      .font-controls button {
+        min-width: 2.5rem; min-height: 2.5rem;
+        font-family: inherit; font-size: 1.05rem;
+        background: transparent; color: var(--ink-soft);
+        border: 1px solid var(--rule); border-radius: 0.4rem;
+        cursor: pointer; padding: 0.25rem 0.5rem;
+      }
+      .font-controls button:hover, .font-controls button:focus-visible {
+        border-color: var(--gold); color: var(--gold);
+      }
+
+      /* Cover */
+      .cover { max-width: 62rem; margin: 0 auto; padding: 1.4rem 1rem 0; }
+      .cover figure { margin: 0; }
+      .cover img {
+        width: 100%; height: auto; display: block;
+        border-radius: 0.35rem;
+        box-shadow: 0 10px 34px rgba(30, 25, 10, 0.22);
+      }
+      .cover figcaption {
+        text-align: center; color: var(--ink-faint);
+        font-style: italic; font-size: 1rem; margin-top: 0.6rem;
+      }
+
+      /* Title block */
+      .title-block {
+        max-width: 42rem; margin: 0 auto; text-align: center;
+        padding: 2.4rem 1.25rem 0.5rem;
+      }
+      .title-block .book-no {
+        color: var(--gold); font-size: 1.05rem; letter-spacing: 0.22em;
+        text-transform: uppercase; font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+        font-weight: 600; margin: 0 0 0.9rem;
+      }
+      h1 {
+        font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+        font-weight: 700; font-size: clamp(2.3rem, 7.2vw, 3.6rem);
+        line-height: 1.08; margin: 0 0 1rem; color: var(--ink);
+      }
+      .byline { font-size: 1.3rem; color: var(--ink-soft); margin: 0; }
+      .byline .name { font-variant: small-caps; letter-spacing: 0.04em; font-size: 1.42rem; color: var(--ink); }
+      .written { color: var(--ink-faint); font-style: italic; font-size: 1.08rem; margin: 0.45rem 0 0; }
+      .ornament {
+        display: flex; align-items: center; justify-content: center; gap: 0.9rem;
+        margin: 1.7rem auto 0; max-width: 20rem; color: var(--gold);
+      }
+      .ornament::before, .ornament::after {
+        content: ""; height: 1px; flex: 1; background: var(--rule);
+      }
+      .ornament span { font-size: 1rem; }
+
+      /* Epigraph */
+      .epigraph {
+        max-width: 36rem; margin: 0 auto; padding: 1.6rem 1.5rem 0.4rem; text-align: center;
+      }
+      .epigraph blockquote {
+        margin: 0; font-style: italic; font-size: 1.28rem; line-height: 1.65; color: var(--ink-soft);
+      }
+      .epigraph cite {
+        display: block; margin-top: 0.8rem; font-style: normal;
+        color: var(--gold); font-size: 1.05rem; letter-spacing: 0.14em; text-transform: uppercase;
+        font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif; font-weight: 600;
+      }
+
+      /* Book body */
+      .book {
+        max-width: 42rem; margin: 0 auto;
+        padding: 1.8rem 1.25rem 1rem;
+        font-size: var(--fs); line-height: 1.78; color: var(--ink);
+      }
+      .book p { margin: 0 0 1.45em; text-align: left; }
+      .book p:first-of-type::first-letter {
+        font-family: "Cormorant Garamond", "EB Garamond", Georgia, serif;
+        font-weight: 700; color: var(--gold);
+        font-size: 3.4em; line-height: 0.82;
+        float: left; padding: 0.06em 0.14em 0 0;
+      }
+      .book p.closing {
+        font-size: 1.06em; line-height: 1.7;
+      }
+      @media (min-width: 640px) {
+        .book p { text-align: justify; hyphens: auto; }
+      }
+
+      footer {
+        max-width: 42rem; margin: 0 auto; text-align: center;
+        padding: 1.4rem 1.25rem 3rem;
+        color: var(--ink-faint); font-size: 1.02rem; line-height: 1.6;
+      }
+      footer .rule { width: 5rem; height: 1px; background: var(--rule); margin: 0 auto 1.2rem; }
+      footer a { color: var(--gold); text-decoration: none; }
+      footer a:hover, footer a:focus-visible { text-decoration: underline; }
+      footer p { margin: 0.25rem 0; }
+
+      @media print {
+        .topbar, .progress, .font-controls { display: none !important; }
+        body { background: #fff; color: #000; }
+        .cover { padding-top: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="home-link" href="https://jesuslovestyler.com/"><span class="house" aria-hidden="true">⌂</span> Jesus Loves Tyler</a>
+        <div class="font-controls" role="group" aria-label="Text size">
+          <span>Text</span>
+          <button type="button" id="fontDown" aria-label="Make text smaller">A−</button>
+          <button type="button" id="fontReset" aria-label="Reset text size">A</button>
+          <button type="button" id="fontUp" aria-label="Make text larger">A+</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="cover">
+        <figure>
+          <img src="assets/cover.webp" alt="A painting of a great multitude of people from every nation, dressed in white robes and holding palm branches, standing before a radiant throne of golden light." width="1792" height="1344" />
+          <figcaption>“A great multitude, which no man could count… dressed in white robes, with palm branches in their hands.”</figcaption>
+        </figure>
+      </div>
+
+      <div class="title-block">
+        <p class="book-no">Book Three</p>
+        <h1>A Multitude No Man Can Count</h1>
+        <p class="byline">By <span class="name">Tyler Austin James Kovalevich</span></p>
+        <p class="written">Written December 26, 2026</p>
+        <div class="ornament" aria-hidden="true"><span>✦</span></div>
+      </div>
+
+      <div class="epigraph">
+        <blockquote>
+          “After these things I looked, and behold, a great multitude, which no man could count, out of every nation of all tribes, peoples, and languages, standing before the throne and before the Lamb, dressed in white robes, with palm branches in their hands.”
+          <cite>Revelation 7:9 · World English Bible</cite>
+        </blockquote>
+      </div>
+
+      <article class="book" id="bookText">
+        <p>Many people and scholars have pondered how many people are going to be in heaven. The truth of the matter is the number is never truly revealed and probably never will be. All we are given is that there is a multitude that no man can count (Revelation 7:9). We are also given warnings from Jesus that we hear quoted through out the world that few will find the way of life (Matthew 7:14). So how many people will actually be in heaven? Will there be more in hell? Truly it is unknown but there’s a lot of hope in scripture.</p>
+
+        <p>Jesus was sent into the world to save the entire world, and none that the Father has given Him will be lost (John 3:17, John 6:39). So there has been much debate of how many the Father has given Him. This is unwise, because King David did a similar sin by having a census (2nd Samuel 24:10, 1 Chronicles 21:1). So it seems that the mystery of God’s numbers belongs to God (Deuteronomy 29:29). If God wanted us to know exactly how many people would get saved or cast away He would’ve told us.</p>
+
+        <p>Many people forget that God also said that many will come from the east and west to sit down in the kingdom (Matthew 8:11). He also said many are in the pathway of destruction (Matthew 7:13). Jesus once asked, “Are few saved?”, and he responded with a parable telling the asker just make sure you strive to get in (Luke 13:23-24). But he doesn’t make it seem bleak even though many won’t get in, He also paints that people from all directions will get in (Luke 13:29-30).</p>
+
+        <p>What we see with God is He doesn’t reveal to us an exact number, even when the Word became flesh (John 1:14). There is so much debate today that says a majority of the world will perish. Jesus came because God loved the world (John 3:16). I do not believe the world will perish. God wishes all to be saved and takes no pleasure in the death of the wicked (1 Timothy 2:4, Ezekiel 33:11). When God makes plans who can stop it (Job 42:2, Isaiah 14:27)? It seems to me there will be more people in heaven than we can imagine, and more people in hell than the sand on the earth (Revelation 20:8).</p>
+
+        <p>Do we really have a portion we can count and say there will be more in heaven or more in hell? I believe the numbers are sacred to God, and He did reveal He will save a multitude no man can count in Revelation. Who are we to measure God’s capabilities to save or his wrath (Romans 9:20, Romans 11:33-34)? Jesus spoke in parables for a reason, so the secrets of the kingdom of heaven would be kept secret (Matthew 13:10-11). I do not mind God keeping it a secret how many people will be saved or perish. My mind is futile and I do not concern myself with things greater than me like Psalm 131 and neither should the world.</p>
+
+        <p class="closing">All I know is that the day of salvation is today, make sure people you know and love are known by God (2 Corinthians 6:2, Galatians 4:9).</p>
+      </article>
+    </main>
+
+    <footer>
+      <div class="rule" aria-hidden="true"></div>
+      <p><em>A Multitude No Man Can Count</em> — Tyler Austin James Kovalevich</p>
+      <p>The Scripture quotation at the head of the book is from the World English Bible, which is in the public domain.</p>
+      <p><a href="https://jesuslovestyler.com/">⌂ Jesus Loves Tyler — home</a></p>
+    </footer>
+
+    <script>
+      (function () {
+        // Text size controls (this session only)
+        var steps = [1.12, 1.28, 1.45, 1.62];
+        var idx = 1;
+        var book = document.getElementById('bookText');
+        function apply() { book.style.fontSize = steps[idx] + 'rem'; }
+        document.getElementById('fontUp').addEventListener('click', function () {
+          if (idx < steps.length - 1) { idx++; apply(); }
+        });
+        document.getElementById('fontDown').addEventListener('click', function () {
+          if (idx > 0) { idx--; apply(); }
+        });
+        document.getElementById('fontReset').addEventListener('click', function () {
+          idx = 1; apply();
+        });
+
+        // Reading progress bar
+        var bar = document.getElementById('progressBar');
+        var ticking = false;
+        function update() {
+          var doc = document.documentElement;
+          var total = doc.scrollHeight - window.innerHeight;
+          var pct = total > 0 ? (window.scrollY / total) * 100 : 0;
+          bar.style.width = pct + '%';
+          ticking = false;
+        }
+        window.addEventListener('scroll', function () {
+          if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+        }, { passive: true });
+        window.addEventListener('resize', update);
+        update();
+      })();
+    </script>
+    <script data-goatcounter="https://jesuslovestyler.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  </body>
+</html>
